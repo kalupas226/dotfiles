@@ -289,6 +289,7 @@ print_manual_setup_reminders() {
     echo "  - Follow https://github.com/pointfreeco/pfw"
     echo ""
     echo "macOS settings:"
+    echo "  - Keyboard: Keyboard -> Keyboard Shortcuts -> Modifier Keys -> set Caps Lock to Control for each keyboard"
     echo "  - Mission Control: Desktop & Dock -> disable Automatically rearrange Spaces based on most recent use"
     echo "  - Trackpad: Trackpad -> enable Tap to click"
     echo "  - Trackpad: Accessibility -> Pointer Control -> Trackpad Options... -> enable dragging and choose Three Finger Drag"

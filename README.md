@@ -109,7 +109,6 @@ scripts/migrate-legacy-links-to-stow.sh
 │   ├── bin/        # User-facing helpers installed into ~/.local/bin
 │   ├── claude/     # Claude Code settings source and statusline
 │   ├── git/        # Git configuration
-│   ├── karabiner/  # Karabiner-Elements configuration
 │   ├── lazygit/    # Lazygit configuration
 │   ├── mise/       # mise tool pins
 │   ├── npm/        # npm defaults
