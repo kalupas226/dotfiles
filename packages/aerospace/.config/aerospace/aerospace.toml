@@ -10,7 +10,7 @@ enable-normalization-opposite-orientation-for-nested-containers = true
 accordion-padding = 30
 
 default-root-container-layout = 'accordion'
-default-root-container-orientation = 'vertical'
+default-root-container-orientation = 'horizontal'
 
 on-focused-monitor-changed = ['move-mouse monitor-lazy-center']
 
@@ -77,7 +77,6 @@ alt-shift-semicolon = 'mode service'
 esc = ['reload-config', 'mode main']
 r = ['flatten-workspace-tree', 'mode main']
 f = ['layout floating tiling', 'mode main']
-backspace = ['close-all-windows-but-current', 'mode main']
 
 alt-shift-h = ['join-with left', 'mode main']
 alt-shift-j = ['join-with down', 'mode main']
@@ -142,7 +141,7 @@ run = 'move-node-to-workspace 3'
 # Workspace 4: Web browsing (Safari opens here and switches to horizontal tiles)
 [[on-window-detected]]
 if.app-id = 'com.apple.Safari'
-run = ['move-node-to-workspace 4', 'layout tiles horizontal']
+run = ['move-node-to-workspace 4', 'layout tiles', 'layout horizontal']
 
 # Workspace 5: iOS Simulator
 [[on-window-detected]]

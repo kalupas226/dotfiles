@@ -64,7 +64,6 @@ Packages:
 - `packages/bin` - installed user-facing helper CLIs such as `dotfiles`
 - `packages/claude` - Claude Code settings source and statusline
 - `packages/git` - `.gitconfig` and global ignore file
-- `packages/karabiner` - Karabiner-Elements config
 - `packages/lazygit` - Lazygit config
 - `packages/mise` - mise tool pins
 - `packages/npm` - npm safety defaults (`.npmrc`)
